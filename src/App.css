@@ -1,0 +1,5 @@
+/* App shell — full-width, no padding override */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
